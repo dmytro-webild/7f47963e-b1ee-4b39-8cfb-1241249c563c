@@ -67,7 +67,7 @@ export default function LandingPage() {
           href: "#products",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/male-administrator-uses-green-screen-tablet-explore-new-growth-strategy_482257-126533.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/male-administrator-uses-green-screen-tablet-explore-new-growth-strategy_482257-126533.jpg?_wi=1"
     />
   </div>
 
@@ -76,7 +76,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="Why USA Buy Pro?"
       description="We believe in transparency, quality, and speed. Our mission is to bridge the gap between premium manufacturers and our valued customers across the country."
-      imageSrc="http://img.b2bpic.net/free-photo/colleagues-working-project-together_23-2147807997.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/colleagues-working-project-together_23-2147807997.jpg?_wi=1"
     />
   </div>
 
@@ -100,7 +100,7 @@ export default function LandingPage() {
               imageAlt: "Modern distribution center view",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/male-administrator-uses-green-screen-tablet-explore-new-growth-strategy_482257-126533.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/male-administrator-uses-green-screen-tablet-explore-new-growth-strategy_482257-126533.jpg?_wi=2",
           imageAlt: "premium product studio shot",
         },
         {
@@ -117,7 +117,7 @@ export default function LandingPage() {
               imageAlt: "Premium verified products",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/colleagues-working-project-together_23-2147807997.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/colleagues-working-project-together_23-2147807997.jpg?_wi=2",
           imageAlt: "premium product studio shot",
         },
         {
@@ -134,7 +134,7 @@ export default function LandingPage() {
               imageAlt: "Support communication interface",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/head-shot-happy-beautiful-young-woman-posing-indoors-looking-camera-smiling_74855-10218.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/head-shot-happy-beautiful-young-woman-posing-indoors-looking-camera-smiling_74855-10218.jpg?_wi=1",
           imageAlt: "premium product studio shot",
         },
       ]}
@@ -240,7 +240,7 @@ export default function LandingPage() {
           role: "Designer",
           company: "Creative Hub",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/head-shot-happy-beautiful-young-woman-posing-indoors-looking-camera-smiling_74855-10218.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/head-shot-happy-beautiful-young-woman-posing-indoors-looking-camera-smiling_74855-10218.jpg?_wi=2",
         },
         {
           id: "2",
